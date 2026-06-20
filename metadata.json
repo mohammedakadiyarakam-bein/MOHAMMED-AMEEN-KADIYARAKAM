@@ -1,0 +1,8 @@
+{
+  "name": "Remix: beIN Sports Jeddah Portal",
+  "description": "Authorized premium beIN SPORTS subscription, renewal, and receiver installation agent portal for Jeddah, Saudi Arabia. Easily compare packages, calculate pricing, manage sports memberships, and request direct WhatsApp activation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
